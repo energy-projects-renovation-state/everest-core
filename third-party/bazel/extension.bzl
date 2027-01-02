@@ -35,9 +35,9 @@ def _deps_impl(module_ctx):
     maybe(
         http_archive,
         name = "com_github_warmcatt_libwebsockets",
-        url = "https://github.com/warmcat/libwebsockets/archive/85c6f7959fd40d8aaf7a50be3c9b75f08389a01c.tar.gz",
-        sha256 = "eceb5b1efdaf73505ee60c1761ae457f9d663aed06009057f8fed117ed8e91b3",
-        strip_prefix = "libwebsockets-85c6f7959fd40d8aaf7a50be3c9b75f08389a01c",
+        url = "https://github.com/warmcat/libwebsockets/archive/901a4007a3b40556f5109553f499ea8790ca1d1c.tar.gz",
+        sha256 = "2dbcb3bd7c65d02254642516c551e4df575a8123797bc8fbd4f8fb58cf87a47f",
+        strip_prefix = "libwebsockets-901a4007a3b40556f5109553f499ea8790ca1d1c",
         build_file = "@everest-core//third-party/bazel:BUILD.libwebsockets.bazel",
     )
 
